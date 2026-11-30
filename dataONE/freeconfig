@@ -21,10 +21,10 @@
       "fa": "این پروفایل کانفیگ‌های عمومی و منتشرشده را با رضایت صاحبانشان جمع‌آوری، تست و بررسی می‌کند تا به جریان آزاد اطلاعات کمک کند.\nبرای افزایش امنیت، هیدیفای یک لایه‌ی امنیتی مبتنی بر وارپ روی این کانفیگ‌ها اعمال می‌کند تا خطر دسترسی غیرمجاز به اطلاعات شما کاهش یابد.\nهیچ ضمانتی برای عملکرد مناسب این کانفیگ‌ها وجود ندارد و توصیه می‌شود فقط در مواقع اضطراری از آن‌ها استفاده کنید."
     }
   },
-  {
+{
     "region": ["ir"],
-    "title": {"en": "Anonymous", "fa": "انانیموس"},
-    "sublink": "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt",
+    "title": {"en": "Mahsa", "fa": "مهسا"},
+    "sublink": "https://raw.githubusercontent.com/mhcfpTopic/config/refs/heads/main/xray_final.txt",
     "tags": { "en": ["Mix"], "fa": ["عمومی"] },
     "consent": {
       "en": "This profile collects publicly published configurations with their owners' consent, then tests and verifies them to support the free flow of information.\nTo enhance security, Hiddify applies a WARP-based security layer to these configurations to reduce the risk of unauthorized access to your information.\nThere is no guarantee that these configurations will work properly, and it is recommended to use them only in emergencies.",
@@ -33,8 +33,18 @@
   },
 {
     "region": ["ir"],
-    "title": {"en": "Mahsa", "fa": "مهسا"},
-    "sublink": "https://raw.githubusercontent.com/hiddify/hiddify-app/refs/heads/main/test.configs/mahsa",
+    "title": {"en": "Mehdi", "fa": "مهدی"},
+    "sublink": "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/Eternity.txt",
+    "tags": { "en": ["Mix"], "fa": ["عمومی"] },
+    "consent": {
+      "en": "Collect Lots of Shadowsocks, ShadowsocksR, Trojan, Vmess from Public Sources & Filter Best Nodes By Speed",
+      "fa": "Collect Lots of Shadowsocks, ShadowsocksR, Trojan, Vmess from Public Sources & Filter Best Nodes By Speed"
+    }
+  },
+  {
+    "region": ["ir"],
+    "title": {"en": "Anonymous", "fa": "انانیموس"},
+    "sublink": "https://raw.githubusercontent.com/4n0nymou3/multi-proxy-config-fetcher/refs/heads/main/configs/proxy_configs.txt",
     "tags": { "en": ["Mix"], "fa": ["عمومی"] },
     "consent": {
       "en": "This profile collects publicly published configurations with their owners' consent, then tests and verifies them to support the free flow of information.\nTo enhance security, Hiddify applies a WARP-based security layer to these configurations to reduce the risk of unauthorized access to your information.\nThere is no guarantee that these configurations will work properly, and it is recommended to use them only in emergencies.",
