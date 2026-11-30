@@ -33,6 +33,16 @@
   },
 {
     "region": ["ir"],
+    "title": {"en": "barry-far", "fa": "barry-far"},
+    "sublink": "https://raw.githubusercontent.com/barry-far/V2ray-config/main/Sub1.txt",
+    "tags": { "en": ["Mix"], "fa": ["عمومی"] },
+    "consent": {
+      "en": "Free V2ray Configs, Updating Every 15 minutes. ",
+      "fa": "Free V2ray Configs, Updating Every 15 minutes. "
+    }
+  },
+{
+    "region": ["ir"],
     "title": {"en": "Mehdi", "fa": "مهدی"},
     "sublink": "https://raw.githubusercontent.com/mahdibland/ShadowsocksAggregator/master/Eternity.txt",
     "tags": { "en": ["Mix"], "fa": ["عمومی"] },
