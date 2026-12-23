@@ -10,7 +10,16 @@
         "fa": "وارپ کلادفلر یک ارائه‌دهنده‌ی رایگان وی‌پی‌ان مبتنی بر وایرگارد است. با فعال کردن این گزینه، با [شرایط خدمات](https://www.cloudflare.com/application/terms/) و [خط‌مشی رازداری](https://www.cloudflare.com/application/privacypolicy/) کلادفلر موافقت می‌کنید."
     }
   },
-
+  {
+    "region": ["ir", "cn", "other"],
+    "title": {"en": "Derafsh", "fa": "درفش"},
+    "sublink": "https://raw.githubusercontent.com/Mehinator/Derafsh/refs/heads/main/derafsh_sub.txt",
+    "tags": { "en": ["Mix"], "fa": ["عمومی"] },
+    "consent": {
+        "en": "Cloudflare WARP is a free WireGuard VPN provider. By enabling this option, you agree to the Cloudflare WARP [Terms of Service](https://www.cloudflare.com/application/terms/) and [Privacy Policy](https://www.cloudflare.com/application/privacypolicy/).",
+        "fa": "وارپ کلادفلر یک ارائه‌دهنده‌ی رایگان وی‌پی‌ان مبتنی بر وایرگارد است. با فعال کردن این گزینه، با [شرایط خدمات](https://www.cloudflare.com/application/terms/) و [خط‌مشی رازداری](https://www.cloudflare.com/application/privacypolicy/) کلادفلر موافقت می‌کنید."
+    }
+  },
   {
     "region": ["ir"],
     "title": {"en": "Patterniha", "fa": "پترنیها"},
